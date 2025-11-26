@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Win 7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="desktop">
+        <!-- icons will work and inserted by javascript -->
+
+    </div>
+
+    <div id="taskbar">
+        <button id="start-button" title="Start Menu"></button> 
+         <!-- title is used to show th small popup text while hovering -->
+          <div id="taskbar-apps"></div>  <!-- will show taskbar apps which are open-->
+          <div id="system-tray">
+            <div id="tray-clock"></div>
+            <div id="date"></div>
+          </div>
+    </div>
+
+    <!-- Start Menu -->
+  <!-- appears when you click the start-button -->
+    <div id="start-menu">
+        <input type ="text" id="start-menu-search" placeholder="Search Program and files"/>
+        <div id="start-menu-list"></div>
+
+    </div>
+
+<!-- right click menu list -->
+ <div id="context-menu">
+    <ul>
+        <li id="context-view"> View </li>
+        <li id="context-sort-by"> Sort By</li>
+        <li id="context-refresh">Refresh</li>
+        <li id="context-new-folder">New</li>
+
+    </ul>
+ </div>
+
+ <!-- icons right click context menu -->
+ <div id="icon-context-menu">
+    <ul>
+        <li id="icon-context-open">Open</li>
+        <li id="icon-context-admin">Open as Administrator</li>
+        <li id="icon-context-delete">Delete</li>
+        <li id="icon-context-rename">Rename</li>
+        <li id="icon-context-properties">Properties</li>
+    </ul>
+ </div>
+
+ <!-- componenets to add -->
+
+
+<!-- componenets to add -->
+
+<!-- ai chat bot -->
+ <!-- Chat assistant window -->
+ <div id="ai-chat" class="window" style="display:none; width:360px; height:420px; right:20px; bottom:60px;">
+    <div class="window-header"><div class="title">AI Assistant</div>
+      <div class="window-controls"><button id="ai-close">×</button></div>
+    </div>
+    <div class="window-content" style="display:flex;flex-direction:column;">
+      <div id="ai-messages" style="flex:1; overflow:auto; padding:8px; background:#f7f7f7;"></div>
+      <div style="display:flex; gap:6px; margin-top:6px;">
+        <input id="ai-input" placeholder="Ask something..." style="flex:1; padding:8px;">
+        <button id="ai-send">Send</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- small dock button to toggle chat -->
+  <button id="ai-toggle" title="AI Assistant" style="position:fixed; right:20px; bottom:50px; z-index:2000;">Chat Bot </button>
+  
+  
+  
+  <!-- weather app -->
+  
+  <div id="weather-widget" style="position:fixed; right:380px; bottom:60px; z-index:1500; width:200px; display:flex; flex-direction:column;"></div>
+  
+  
+
+    
+<script src="script.js"></script>
+</body>
+</html>
